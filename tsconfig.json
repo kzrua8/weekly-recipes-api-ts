@@ -19,7 +19,7 @@
     "skipLibCheck": true,
 
     /* Node types */
-    "types": ["node"],
+    "types": ["node", "jest"],
 
     /* Outputs */
     "sourceMap": true,
