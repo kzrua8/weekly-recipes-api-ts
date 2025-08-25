@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    /* Layout */
+    "rootDir": "src",
+    "outDir": "dist",
+
+    /* Runtime / Modules */
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+
+    /* Type system & ergonomics */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "esModuleInterop": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+
+    /* Node types */
+    "types": ["node"],
+
+    /* Outputs */
+    "sourceMap": true,
+    "declaration": false,
+    "declarationMap": false,
+
+    /* Misc */
+    "resolveJsonModule": true
+  },
+  "include": ["src"]
+}
