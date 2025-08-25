@@ -13,7 +13,7 @@ const app = express();
 app.use(express.json());
 
 // Mock data
-let recipes: Recipe[] = [
+const recipes: Recipe[] = [
   {
     id: 1,
     name: "Chicken Curry",
